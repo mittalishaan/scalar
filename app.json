@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "Scalar",
+    "slug": "scalar",
+    "scheme": "scalar",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.scalar.scalar",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Scalar can use Face ID to protect locally stored account credentials.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.scalar.scalar",
+      "googleServicesFile": "./google-services.json",
+      "predictiveBackGestureEnabled": true
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      "expo-apple-authentication",
+      "expo-secure-store",
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F4F5F7",
+          "dark": {
+            "backgroundColor": "#0D0F12"
+          },
+          "resizeMode": "contain"
+        }
+      ],
+      "@react-native-google-signin/google-signin",
+      "@react-native-firebase/app",
+      "@react-native-firebase/auth"
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "reactCompiler": true
+    },
+    "extra": {
+      "productDescription": "A clean, unified Canvas grade and assignment tracker for students.",
+      "router": {},
+      "eas": {
+        "projectId": "55aad462-3cad-42bd-9108-9bce461e0a45"
+      }
+    }
+  }
+}

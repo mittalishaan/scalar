@@ -1,0 +1,5 @@
+import { AppText, Card, Screen } from "@/components/ui";
+
+export default function PrivacySettingsScreen() {
+  return <Screen><AppText variant="title">Privacy</AppText><Card><AppText variant="label">Canvas tokens</AppText><AppText variant="caption">Tokens stay in operating-system secure storage and are sent only to your selected Canvas institution. Tokens never sync through Firebase.</AppText></Card><Card><AppText variant="label">Cross-device data</AppText><AppText variant="caption">When you use a Scalar email or provider account, normalized course, grade, and assignment snapshots sync privately through Firebase so your devices show the same academic view. Access is restricted to your Firebase user ID.</AppText></Card><Card><AppText variant="label">AI metadata</AppText><AppText variant="caption">When Firebase AI enrichment is configured, Scalar sends only course names, course codes, and assignment names to its authenticated server function. Canvas tokens, descriptions, grades, scores, and submissions are never sent to the AI service.</AppText></Card></Screen>;
+}
